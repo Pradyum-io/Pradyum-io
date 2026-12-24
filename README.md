@@ -24,13 +24,26 @@
 
 | project | what it is | stack |
 | :--- | :--- | :--- |
+| **[agent-loop](https://github.com/Pradyum-io/agent-loop)** | zero-dependency python runtime for autonomous ai agents & tool-calling loops | `python` `cli` `llms` |
+| **[pradyum-io.github.io](https://pradyum-io.github.io)** | minimalist dark-mode personal site with an interactive terminal | `html` `css` `js` |
 | **[primecoreinfo](https://github.com/Pradyum-io/PrimeInfo)** | it & cloud transformation web platform — static build, glassmorphism ui | `html` `css` `python` |
 | **[aniket-portfolio](https://github.com/Pradyum-io/aniket-portfolio)** | cross-platform developer portfolio built for web | `flutter` `dart` |
 | **[avishkar-portfolio](https://github.com/Pradyum-io/avishkar-portfolio)** | minimal developer portfolio crafted with vanilla web tech | `html` `css` `js` |
-| **`stealth / private`** | autonomous ai sdr agents, personal workflow os, and python automation labs | `python` `typescript` |
+
+<br />
+
+### `// recent shipping`
+
+<!-- RECENT_ACTIVITY:START -->
+- `quietly shipping in private repos`
+<!-- RECENT_ACTIVITY:END -->
 
 <br />
 
 ---
 
-<sub>`automate > repeat` · always building something that saves time.</sub>
+<sub>
+  `automate > repeat` ·
+  <a href="https://pradyum-io.github.io">pradyum-io.github.io</a> ·
+  <a href="mailto:pradyumnanimbalkar01@gmail.com">pradyumnanimbalkar01@gmail.com</a>
+</sub>
