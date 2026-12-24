@@ -35,7 +35,11 @@
 ### `// recent shipping`
 
 <!-- RECENT_ACTIVITY:START -->
-- `quietly shipping in private repos`
+- `2026-12-24` · [`Pradyum-io`](https://github.com/Pradyum-io/Pradyum-io) — [_feat: add agent-loop, site links & daily auto-updating shipping feed_](https://github.com/Pradyum-io/Pradyum-io/commit/bede6dcee05c4e37e0176ccc504b097cdc3f3b96)
+- `2026-12-24` · [`pradyum-io.github.io`](https://github.com/Pradyum-io/pradyum-io.github.io) — [_feat: minimalist dark-mode personal site & interactive terminal_](https://github.com/Pradyum-io/pradyum-io.github.io/commit/aec0babdf86a44691aecff909441491eaa115bd6)
+- `2026-12-24` · [`agent-loop`](https://github.com/Pradyum-io/agent-loop) — [_feat: initial zero-dependency autonomous agent & tool-calling runtime_](https://github.com/Pradyum-io/agent-loop/commit/23d06acd35511058d6c5322d480b9ac79ea89e77)
+- `2026-12-24` · [`avishkar-portfolio`](https://github.com/Pradyum-io/avishkar-portfolio) — [_docs: add minimalist showcase readme_](https://github.com/Pradyum-io/avishkar-portfolio/commit/09de1ce8b90f71e3cdb1a8576d070a9cc60d66c6)
+- `2026-12-24` · [`aniket-portfolio`](https://github.com/Pradyum-io/aniket-portfolio) — [_docs: replace default flutter boilerplate with clean showcase readme_](https://github.com/Pradyum-io/aniket-portfolio/commit/491f459a6b174e280b8c47aab5de185d485f845c)
 <!-- RECENT_ACTIVITY:END -->
 
 <br />
