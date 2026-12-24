@@ -25,6 +25,7 @@
 | project | what it is | stack |
 | :--- | :--- | :--- |
 | **[agent-loop](https://github.com/Pradyum-io/agent-loop)** | zero-dependency python runtime for autonomous ai agents & tool-calling loops | `python` `cli` `llms` |
+| **[flow-runner](https://github.com/Pradyum-io/flow-runner)** | zero-dependency YAML workflow automation CLI — chain shell, http & template steps | `python` `yaml` `cli` |
 | **[pradyum-io.github.io](https://pradyum-io.github.io)** | minimalist dark-mode personal site with an interactive terminal | `html` `css` `js` |
 | **[primecoreinfo](https://github.com/Pradyum-io/PrimeInfo)** | it & cloud transformation web platform — static build, glassmorphism ui | `html` `css` `python` |
 | **[aniket-portfolio](https://github.com/Pradyum-io/aniket-portfolio)** | cross-platform developer portfolio built for web | `flutter` `dart` |
@@ -41,6 +42,14 @@
 - `2026-12-24` · [`avishkar-portfolio`](https://github.com/Pradyum-io/avishkar-portfolio) — [_docs: add minimalist showcase readme_](https://github.com/Pradyum-io/avishkar-portfolio/commit/09de1ce8b90f71e3cdb1a8576d070a9cc60d66c6)
 - `2026-12-24` · [`aniket-portfolio`](https://github.com/Pradyum-io/aniket-portfolio) — [_docs: replace default flutter boilerplate with clean showcase readme_](https://github.com/Pradyum-io/aniket-portfolio/commit/491f459a6b174e280b8c47aab5de185d485f845c)
 <!-- RECENT_ACTIVITY:END -->
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pradyum-io/Pradyum-io/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pradyum-io/Pradyum-io/output/snake-light.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Pradyum-io/Pradyum-io/output/snake-dark.svg" width="100%">
+</picture>
 
 <br />
 
