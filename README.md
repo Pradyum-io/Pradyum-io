@@ -6,6 +6,10 @@
 
 <br />
 
+```bash
+curl -sL pradyum-io.github.io/card
+```
+
 ### `// what i'm into`
 
 - **ai agents** — autonomous outreach, tool-calling loops, and multi-step ops agents
@@ -26,6 +30,7 @@
 | :--- | :--- | :--- |
 | **[agent-loop](https://github.com/Pradyum-io/agent-loop)** | zero-dependency python runtime for autonomous ai agents & tool-calling loops | `python` `cli` `llms` |
 | **[flow-runner](https://github.com/Pradyum-io/flow-runner)** | zero-dependency YAML workflow automation CLI — chain shell, http & template steps | `python` `yaml` `cli` |
+| **[prompt-eval](https://github.com/Pradyum-io/prompt-eval)** | zero-dependency python CLI to test & score LLM prompts against YAML suites | `python` `evals` `cli` |
 | **[pradyum-io.github.io](https://pradyum-io.github.io)** | minimalist dark-mode personal site with an interactive terminal | `html` `css` `js` |
 | **[primecoreinfo](https://github.com/Pradyum-io/PrimeInfo)** | it & cloud transformation web platform — static build, glassmorphism ui | `html` `css` `python` |
 | **[aniket-portfolio](https://github.com/Pradyum-io/aniket-portfolio)** | cross-platform developer portfolio built for web | `flutter` `dart` |
