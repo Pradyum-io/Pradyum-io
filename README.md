@@ -36,11 +36,11 @@
 ### `// recent shipping`
 
 <!-- RECENT_ACTIVITY:START -->
-- `2026-12-24` · [`pradyum-io.github.io`](https://github.com/Pradyum-io/pradyum-io.github.io) — [_Merge pull request #1 from Pradyum-io/feat/live-agent-simulator_](https://github.com/Pradyum-io/pradyum-io.github.io/commit/766dde3bd14b9fa7223f5e3f752b44cbc5d4e70d)
+- `2026-12-24` · [`Pradyum-io`](https://github.com/Pradyum-io/Pradyum-io) — [_Merge pull request #1 from Pradyum-io/feat/emerald-snake-and-flow-runner_](https://github.com/Pradyum-io/Pradyum-io/commit/81b90426207342160700ffc2eaacfdd31d645ec4)
+- `2026-12-24` · [`pradyum-io.github.io`](https://github.com/Pradyum-io/pradyum-io.github.io) — [_Merge pull request #2 from Pradyum-io/feat/live-github-sync-and-flow-run…_](https://github.com/Pradyum-io/pradyum-io.github.io/commit/af6488af2e410dc17037f96b317a224b7365724d)
+- `2026-12-24` · [`flow-runner`](https://github.com/Pradyum-io/flow-runner) — [_feat: initial zero-dependency YAML workflow automation CLI_](https://github.com/Pradyum-io/flow-runner/commit/28f783dd1aabe0df270cb91ff8927b61dfccb7b3)
 - `2026-12-24` · [`agent-loop`](https://github.com/Pradyum-io/agent-loop) — [_Merge pull request #2 from Pradyum-io/feat/v0.1.0-release-polish_](https://github.com/Pradyum-io/agent-loop/commit/51a8a0f1a54932d72b2f5d69e784222dae9c23ae)
-- `2026-12-24` · [`Pradyum-io`](https://github.com/Pradyum-io/Pradyum-io) — [_fix(activity): pull freshest public commits per repo with zero 90-day ex…_](https://github.com/Pradyum-io/Pradyum-io/commit/c5dd047f071773dd6d17420a6819a519fe5b4547)
 - `2026-12-24` · [`avishkar-portfolio`](https://github.com/Pradyum-io/avishkar-portfolio) — [_docs: add minimalist showcase readme_](https://github.com/Pradyum-io/avishkar-portfolio/commit/09de1ce8b90f71e3cdb1a8576d070a9cc60d66c6)
-- `2026-12-24` · [`aniket-portfolio`](https://github.com/Pradyum-io/aniket-portfolio) — [_docs: replace default flutter boilerplate with clean showcase readme_](https://github.com/Pradyum-io/aniket-portfolio/commit/491f459a6b174e280b8c47aab5de185d485f845c)
 <!-- RECENT_ACTIVITY:END -->
 
 <br />
