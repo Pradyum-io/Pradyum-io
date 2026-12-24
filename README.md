@@ -41,11 +41,11 @@ curl -sL pradyum-io.github.io/card
 ### `// recent shipping`
 
 <!-- RECENT_ACTIVITY:START -->
-- `2026-12-24` · [`Pradyum-io`](https://github.com/Pradyum-io/Pradyum-io) — [_Merge pull request #1 from Pradyum-io/feat/emerald-snake-and-flow-runner_](https://github.com/Pradyum-io/Pradyum-io/commit/81b90426207342160700ffc2eaacfdd31d645ec4)
-- `2026-12-24` · [`pradyum-io.github.io`](https://github.com/Pradyum-io/pradyum-io.github.io) — [_Merge pull request #2 from Pradyum-io/feat/live-github-sync-and-flow-run…_](https://github.com/Pradyum-io/pradyum-io.github.io/commit/af6488af2e410dc17037f96b317a224b7365724d)
+- `2026-12-24` · [`Pradyum-io`](https://github.com/Pradyum-io/Pradyum-io) — [_Merge pull request #2 from Pradyum-io/feat/ai-trilogy-and-curl-card_](https://github.com/Pradyum-io/Pradyum-io/commit/6d4f49b84eb520dbe618233610c3d8ab453a614b)
+- `2026-12-24` · [`pradyum-io.github.io`](https://github.com/Pradyum-io/pradyum-io.github.io) — [_Merge pull request #3 from Pradyum-io/feat/curl-card-and-cmdk_](https://github.com/Pradyum-io/pradyum-io.github.io/commit/bb9d9ba873e519620e16763eb11db1f522826a56)
+- `2026-12-24` · [`.github`](https://github.com/Pradyum-io/.github) — [_chore: add default community issue forms, PR template & security policy_](https://github.com/Pradyum-io/.github/commit/8c5eee61b45c70daf4e715021f3ebe338bb9e3c0)
+- `2026-12-24` · [`prompt-eval`](https://github.com/Pradyum-io/prompt-eval) — [_feat: initial zero-dependency LLM prompt evaluation CLI_](https://github.com/Pradyum-io/prompt-eval/commit/f083f6ad199df885f09e30b838ca794d6eb8ac30)
 - `2026-12-24` · [`flow-runner`](https://github.com/Pradyum-io/flow-runner) — [_feat: initial zero-dependency YAML workflow automation CLI_](https://github.com/Pradyum-io/flow-runner/commit/28f783dd1aabe0df270cb91ff8927b61dfccb7b3)
-- `2026-12-24` · [`agent-loop`](https://github.com/Pradyum-io/agent-loop) — [_Merge pull request #2 from Pradyum-io/feat/v0.1.0-release-polish_](https://github.com/Pradyum-io/agent-loop/commit/51a8a0f1a54932d72b2f5d69e784222dae9c23ae)
-- `2026-12-24` · [`avishkar-portfolio`](https://github.com/Pradyum-io/avishkar-portfolio) — [_docs: add minimalist showcase readme_](https://github.com/Pradyum-io/avishkar-portfolio/commit/09de1ce8b90f71e3cdb1a8576d070a9cc60d66c6)
 <!-- RECENT_ACTIVITY:END -->
 
 <br />
