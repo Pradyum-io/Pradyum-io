@@ -1,0 +1,75 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#27272a" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="50%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="228" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="898" height="228" rx="14" fill="#09090b" stroke="url(#borderGrad)" stroke-width="1.2"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Subtle dot matrix -->
+    <rect x="0" y="0" width="900" height="230" fill="url(#dots)"/>
+    <!-- Ambient glow -->
+    <rect x="0" y="0" width="900" height="230" fill="url(#glow)"/>
+
+    <!-- Top terminal chrome divider -->
+    <line x1="1" y1="42" x2="899" y2="42" stroke="#18181b" stroke-width="1"/>
+
+    <!-- Minimal window controls -->
+    <circle cx="26" cy="21" r="4.5" fill="#27272a"/>
+    <circle cx="42" cy="21" r="4.5" fill="#27272a"/>
+    <circle cx="58" cy="21" r="4.5" fill="#3f3f46"/>
+
+    <!-- Top center/left path -->
+    <text x="80" y="25" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">pradyum-io ~ /agents</text>
+
+    <!-- Live status pill on top right -->
+    <rect x="732" y="10" width="144" height="22" rx="11" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+    <circle cx="747" cy="21" r="3.5" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="758" y="24.5" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">online · shipping</text>
+
+    <!-- Left main identity block -->
+    <text x="38" y="84" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6" opacity="0.9">&gt;_ autonomous systems &amp; workflows</text>
+
+    <text x="36" y="138" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.8">pradyumna<tspan fill="#22c55e">.</tspan></text>
+
+    <text x="38" y="172" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.1">building ai agents, smart automations &amp; tools that run themselves.</text>
+
+    <!-- Subtle bottom tags -->
+    <text x="38" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">python<tspan fill="#3f3f46">  /  </tspan>typescript<tspan fill="#3f3f46">  /  </tspan>ai agents<tspan fill="#3f3f46">  /  </tspan>automation</text>
+
+    <!-- Right-side minimal terminal spec card -->
+    <rect x="602" y="66" width="264" height="136" rx="10" fill="#111114" fill-opacity="0.9" stroke="#27272a" stroke-width="1"/>
+    <text x="622" y="90" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">$ cat profile.yml</text>
+    <line x1="622" y1="100" x2="846" y2="100" stroke="#1f1f23" stroke-width="1"/>
+
+    <text x="622" y="121" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">focus:</text>
+    <text x="682" y="121" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ai agents &amp; ops</text>
+
+    <text x="622" y="143" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ethos:</text>
+    <text x="682" y="143" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">automate &gt; repeat</text>
+
+    <text x="622" y="165" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">style:</text>
+    <text x="682" y="165" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">minimal · dark · fast</text>
+
+    <text x="622" y="187" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">loop:</text>
+    <text x="682" y="187" fill="#22c55e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">think → build → ship</text>
+  </g>
+</svg>

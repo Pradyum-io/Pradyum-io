@@ -1,0 +1,60 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowLight" cx="82%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#16a34a" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#0284c7" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotsLight" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#d4d4d8" opacity="0.7"/>
+    </pattern>
+    <clipPath id="cardClipLight">
+      <rect x="1" y="1" width="898" height="228" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="228" rx="14" fill="#fafafa" stroke="#e4e4e7" stroke-width="1.2"/>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect x="0" y="0" width="900" height="230" fill="url(#dotsLight)"/>
+    <rect x="0" y="0" width="900" height="230" fill="url(#glowLight)"/>
+
+    <line x1="1" y1="42" x2="899" y2="42" stroke="#e4e4e7" stroke-width="1"/>
+
+    <circle cx="26" cy="21" r="4.5" fill="#d4d4d8"/>
+    <circle cx="42" cy="21" r="4.5" fill="#d4d4d8"/>
+    <circle cx="58" cy="21" r="4.5" fill="#a1a1aa"/>
+
+    <text x="80" y="25" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">pradyum-io ~ /agents</text>
+
+    <rect x="732" y="10" width="144" height="22" rx="11" fill="#f4f4f5" stroke="#e4e4e7" stroke-width="1"/>
+    <circle cx="747" cy="21" r="3.5" fill="#16a34a">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="758" y="24.5" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">online · shipping</text>
+
+    <text x="38" y="84" fill="#16a34a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6">&gt;_ autonomous systems &amp; workflows</text>
+
+    <text x="36" y="138" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.8">pradyumna<tspan fill="#16a34a">.</tspan></text>
+
+    <text x="38" y="172" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.1">building ai agents, smart automations &amp; tools that run themselves.</text>
+
+    <text x="38" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">python<tspan fill="#d4d4d8">  /  </tspan>typescript<tspan fill="#d4d4d8">  /  </tspan>ai agents<tspan fill="#d4d4d8">  /  </tspan>automation</text>
+
+    <rect x="602" y="66" width="264" height="136" rx="10" fill="#ffffff" fill-opacity="0.92" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="622" y="90" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">$ cat profile.yml</text>
+    <line x1="622" y1="100" x2="846" y2="100" stroke="#f4f4f5" stroke-width="1"/>
+
+    <text x="622" y="121" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">focus:</text>
+    <text x="682" y="121" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ai agents &amp; ops</text>
+
+    <text x="622" y="143" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">ethos:</text>
+    <text x="682" y="143" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">automate &gt; repeat</text>
+
+    <text x="622" y="165" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">style:</text>
+    <text x="682" y="165" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">minimal · dark · fast</text>
+
+    <text x="622" y="187" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">loop:</text>
+    <text x="682" y="187" fill="#16a34a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">think → build → ship</text>
+  </g>
+</svg>
